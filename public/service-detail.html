@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about healthcare services available at St. Agnes Health Centre in Douala.">
+    <meta name="robots" content="noindex, follow">
     <title>Service Detail - St. Agnes Health Centre</title>
+    <link rel="canonical" href="https://stagnes.com/services.html">
     <!-- Local Bootstrap CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <!-- Global styles -->
@@ -28,7 +31,7 @@
         <div class="mb-3">
             <button class="btn btn-light" type="button" onclick="history.back()" aria-label="Go back">← Back</button>
         </div>
-        <h2 class="text-center mb-4" id="service-title">Service Detail</h2>
+        <h1 class="text-center mb-4" id="service-title">Service Detail</h1>
         <div id="service-details">
             <!-- Service details will be dynamically added here -->
         </div>
@@ -47,32 +50,44 @@
     </script>
     <script>
         const serviceDetails = {
-            'service.general.name': {
-                imageUrl: 'images/service-general.jpg',
-                description: 'A general checkup is a routine medical examination to evaluate your overall health. It typically includes a physical exam, review of medical history, and basic tests.'
-            },
-            'service.ultrasound.name': {
-                imageUrl: 'images/service-ultrasound.jpg',
-                description: 'Ultrasound is a non-invasive diagnostic imaging technique that uses sound waves to create images of organs and structures within the body.'
-            },
-            'service.pediatrics.name': {
-                imageUrl: 'images/service-pediatrics.jpg',
-                description: 'Pediatrics is the branch of medicine dealing with the health and medical care of infants, children, and adolescents from birth up to the age of 18.'
-            }
+            ultrasound: { name: 'Ultrasound', description: 'Diagnostic imaging using ultrasound technology.' },
+            vaccination: { name: 'Vaccination', description: 'Routine immunizations for disease prevention.' },
+            hospitalisation: { name: 'Hospitalisation', description: 'In-patient care for treatment and recovery.' },
+            laboratory: { name: 'Laboratory', description: 'Biological and biomedical analysis services.' },
+            bacteriology: { name: 'Bacteriology', description: 'Testing for bacterial infections and antibiotic resistance.' },
+            'health-education': { name: 'Health Education', description: 'Public awareness and preventive health education.' },
+            'family-planning': { name: 'Family Planning', description: 'Guidance on family planning and reproductive health.' },
+            'operating-room': { name: 'Operating Room', description: 'Minor surgical procedures in an equipped theatre.' },
+            'minor-surgery': { name: 'Minor Surgery', description: 'Outpatient surgical care for small procedures.' },
+            delivery: { name: 'Delivery', description: 'Childbirth services provided by trained professionals.' },
+            'pro-pharmacy': { name: 'Pro-Pharmacy', description: 'Access to prescription and over-the-counter medications.' },
+            pediatrics: { name: 'Pediatrics', description: 'Healthcare services for infants, children and adolescents.' },
+            maternity: { name: 'Maternity', description: 'Maternity care for mothers and families.' }
         };
 
         const serviceDetailsDiv = document.getElementById('service-details');
-        const urlParams = new URLSearchParams(window.location.search);
-        const serviceKey = urlParams.get('service');
+        const serviceKey = new URLSearchParams(window.location.search).get('service');
+        const service = serviceKey ? serviceDetails[serviceKey] : null;
 
-        if (serviceKey && serviceDetails[serviceKey]) {
-            const service = serviceDetails[serviceKey];
-            serviceDetailsDiv.innerHTML = `
-                <img src="${service.imageUrl}" alt="${serviceKey}" class="service-image">
-                <p class="text-center">${service.description}</p>
-            `;
+        if (service) {
+            document.getElementById('service-title').textContent = service.name;
+            document.title = `${service.name} - St. Agnes Health Centre`;
+            const description = document.createElement('p');
+            description.className = 'text-center';
+            description.textContent = service.description;
+            serviceDetailsDiv.appendChild(description);
+
+            const appointmentLink = document.createElement('a');
+            appointmentLink.href = 'appointment.html';
+            appointmentLink.className = 'btn btn-green';
+            appointmentLink.textContent = 'Book an appointment';
+            serviceDetailsDiv.appendChild(appointmentLink);
         } else {
-            serviceDetailsDiv.innerHTML = '<p class="text-center">Service details not found.</p>';
+            document.getElementById('service-title').textContent = 'Service details';
+            const message = document.createElement('p');
+            message.className = 'text-center';
+            message.textContent = 'Choose a service from the full service list to view its details.';
+            serviceDetailsDiv.appendChild(message);
         }
     </script>
 </body>

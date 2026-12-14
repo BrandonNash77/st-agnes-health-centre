@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Schedule an appointment at St. Agnes Health Centre in Douala. Pick a time that works for you or reach us directly by phone or WhatsApp.">
   <title>Schedule Appointment - St. Agnes Health Centre</title>
+  <link rel="canonical" href="https://stagnes.com/appointment.html">
 
   <link href="css/bootstrap.min.css" rel="stylesheet" />
   <link href="styles.css" rel="stylesheet" />
   <style>
     .calendly-inline-widget {
-      min-width: 280px;
+      width: 100%;
+      min-width: 0;
       height: 700px;
     }
   </style>
@@ -27,6 +29,7 @@
         <a href="index.html#about">About Us</a>
         <a href="services.html">Services</a>
         <a href="our-team.html">Our Team</a>
+        <a href="locations.html" data-i18n="nav.locations">Our Locations</a>
         <a href="index.html#contact">Contact</a>
     </div>
 </nav>
@@ -48,6 +51,7 @@
                     <li class="nav-item"><a class="nav-link" href="index.html#about" data-i18n="nav.about">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="our-team.html" data-i18n="nav.team">Our Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="locations.html" data-i18n="nav.locations">Our Locations</a></li>
                     <li class="nav-item"><a class="nav-link active" href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </div>
@@ -131,6 +135,7 @@
                     <h3 style="padding:16px 16px 0;" data-i18n="page.appointment.calendar_heading">Pick a Date &amp; Time</h3>
                     <!-- Calendly inline widget - embeds calendar directly -->
                     <div class="calendly-inline-widget" data-url="https://calendly.com/stagneshealthcentre1/30min"></div>
+                    <p class="text-center" style="padding:0 16px 16px;">Prefer not to load the calendar? <a href="tel:+237671457143">Call us</a> or <a href="https://wa.me/237671457143" target="_blank" rel="noopener noreferrer">message us on WhatsApp</a>.</p>
                 </div>
             </div>
         </div>
@@ -188,7 +193,11 @@
                 <h4 data-i18n="footer.follow_us">Newsletter</h4>
                 <p style="font-size:0.92rem;color:var(--clr-footer-text);margin-bottom:0;" data-i18n="footer.newsletter_intro">Subscribe for health tips and updates from St. Agnes.</p>
                 <form id="footer-newsletter-form" class="footer-newsletter-form" aria-label="Subscribe to newsletter">
-                    <input id="footer-newsletter-email" type="email" placeholder="" data-i18n-placeholder="footer.newsletter_placeholder" aria-label="Email address">
+                    <input id="footer-newsletter-email" type="email" placeholder="" data-i18n-placeholder="footer.newsletter_placeholder" aria-label="Email address" required>
+                    <div class="newsletter-consent">
+                        <input type="checkbox" id="footer-newsletter-consent" name="newsletterConsent" required>
+                        <label for="footer-newsletter-consent">I agree to receive newsletter updates. <a href="privacy-policy.html" target="_blank">Privacy Policy</a></label>
+                    </div>
                     <button type="submit" data-i18n="footer.subscribe">Subscribe</button>
                 </form>
                 <div id="footer-newsletter-message"></div>
@@ -216,6 +225,5 @@
 <script src="js/bootstrap.bundle.min.js"></script>
 <script src="script.js"></script>
 <script src="lang.js"></script>
-<script src="https://assets.calendly.com/assets/external/widget.js"></script>
 </body>
 </html>

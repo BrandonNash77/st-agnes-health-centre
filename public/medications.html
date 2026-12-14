@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>Medications - Patient Portal</title>
     <!-- Local Bootstrap CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -108,7 +109,11 @@
     <div class="footer-column footer-newsletter">
       <h4 data-i18n="footer.follow_us">Newsletter</h4>
       <form id="footer-newsletter-form" aria-label="Subscribe to newsletter">
-        <input id="footer-newsletter-email" type="email" placeholder="" data-i18n-placeholder="footer.newsletter_placeholder" aria-label="Email">
+        <input id="footer-newsletter-email" type="email" placeholder="" data-i18n-placeholder="footer.newsletter_placeholder" aria-label="Email" required>
+        <div class="newsletter-consent">
+          <input type="checkbox" id="footer-newsletter-consent" name="newsletterConsent" required>
+          <label for="footer-newsletter-consent">I agree to receive newsletter updates. <a href="privacy-policy.html" target="_blank">Privacy Policy</a></label>
+        </div>
         <button type="submit" data-i18n="footer.subscribe">Subscribe</button>
       </form>
       <div id="footer-newsletter-message" style="margin-top:8px;color:#bff7f7;"></div>

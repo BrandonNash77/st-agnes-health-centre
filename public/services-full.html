@@ -3,7 +3,9 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Browse medical, diagnostic, maternity, pharmacy and preventive health services available at St. Agnes Health Centre in Douala.">
 	<title>All Services - St. Agnes Health Centre</title>
+	<link rel="canonical" href="https://stagnes.com/services.html">
 	<link href="css/bootstrap.min.css" rel="stylesheet">
 	<link href="styles.css" rel="stylesheet">
 	<!-- Google Translate (same init as main site) -->
@@ -19,8 +21,8 @@
         }
     </script>
     <!-- Google Translate Setup -->
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script src="translate.js"></script>
+    <script defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script defer src="translate.js"></script>
 </head>
 <body>
 	<!-- Navbar/menu removed as requested; page is standalone -->
@@ -28,11 +30,11 @@
 	<main>
 	<section id="services" class="services py-5">
 	    <div class="container">
-	        <h2 class="text-center mb-4" id="services-title">Our Services - Full List</h2>
+	        <h1 class="text-center mb-4" id="services-title">Our Services - Full List</h1>
 	        <div class="row align-items-stretch g-4">
 	            <!-- Restored comprehensive grid (clickable service cards) -->
 	            <div class="col">
-	                <a href="service-ultrasound.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=ultrasound" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-teal">🔊</div>
@@ -44,7 +46,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-vaccination.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=vaccination" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-blue">💉</div>
@@ -68,7 +70,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-hospitalisation.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=hospitalisation" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-purple">🏥</div>
@@ -80,7 +82,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-laboratory.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=laboratory" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-orange">🔬</div>
@@ -92,7 +94,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-bacteriology.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=bacteriology" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-red">🦠</div>
@@ -104,7 +106,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-health-education.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=health-education" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-yellow">📚</div>
@@ -116,7 +118,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-family-planning.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=family-planning" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-pink">👶</div>
@@ -128,7 +130,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-operating-room.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=operating-room" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-teal">🏥</div>
@@ -140,7 +142,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-minor-surgery.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=minor-surgery" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-blue">✂️</div>
@@ -152,7 +154,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-delivery.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=delivery" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-purple">🤰</div>
@@ -164,7 +166,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-pro-pharmacy.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=pro-pharmacy" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-orange">💊</div>
@@ -176,7 +178,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-pediatrics.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=pediatrics" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-red">👶</div>
@@ -188,7 +190,7 @@
 	            </div>
 
 	            <div class="col">
-	                <a href="service-maternity.html" class="card h-100 service-link">
+	                <a href="service-detail.html?service=maternity" class="card h-100 service-link">
 	                    <div class="card-body d-flex flex-column">
 	                        <div class="service-head mb-2">
 	                          <div class="service-icon bg-icon-teal">🤰</div>

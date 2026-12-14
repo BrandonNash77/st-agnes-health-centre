@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact St. Agnes Health Centre — send us a message, call us, or visit us in Douala-Bassa.">
     <title>Contact Us - St. Agnes Health Centre</title>
+    <link rel="canonical" href="https://stagnes.com/contact.html">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="styles.css" rel="stylesheet">
     <script type="text/javascript">
@@ -16,8 +17,8 @@
             }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script src="translate.js"></script>
+    <script defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script defer src="translate.js"></script>
 </head>
 <body>
 
@@ -30,6 +31,7 @@
         <a href="about.html">About Us</a>
         <a href="services.html">Services</a>
         <a href="our-team.html">Our Team</a>
+        <a href="locations.html" data-i18n="nav.locations">Our Locations</a>
         <a href="contact.html">Contact</a>
     </div>
 </nav>
@@ -50,6 +52,7 @@
                     <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="our-team.html" data-i18n="nav.team">Our Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="locations.html" data-i18n="nav.locations">Our Locations</a></li>
                     <li class="nav-item"><a class="nav-link active" href="contact.html" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </div>
@@ -123,7 +126,7 @@
                     </div>
                 </div>
                 <div class="map-wrapper">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.034684286839!2d9.717568614513672!3d4.034789997104885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10610f0f0f0f0f0f%3A0xabc123def456!2sSt.+Agnes+Health+Centre!5e0!3m2!1sen!2scm!4v1692168000000" width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy" title="St. Agnes Health Centre location"></iframe>
+                    <iframe data-cookie-embed src="about:blank" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.034684286839!2d9.717568614513672!3d4.034789997104885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10610f0f0f0f0f0f%3A0xabc123def456!2sSt.+Agnes+Health+Centre!5e0!3m2!1sen!2scm!4v1692168000000" width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy" title="St. Agnes Health Centre location"></iframe>
                 </div>
             </div>
             <div class="reveal reveal-delay-2">
@@ -162,6 +165,10 @@
                         <div class="form-group">
                             <label for="contact-message" data-i18n="form.message">Message</label>
                             <textarea id="contact-message" name="message" placeholder="Write your message here..." data-i18n-placeholder="form.message_ph" rows="5" required></textarea>
+                        </div>
+                        <div class="form-group consent-group">
+                            <input type="checkbox" id="contact-consent" name="privacyConsent" value="accepted" required>
+                            <label for="contact-consent">I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a> and consent to St. Agnes Health Centre using these details to respond to my enquiry.</label>
                         </div>
                         <div class="text-center">
                             <button type="submit" class="btn-primary-custom" style="width:100%;justify-content:center;">
@@ -233,6 +240,12 @@
         </div>
         <div class="footer-bottom">
             <div>&copy; <span id="footer-year"></span> St. Agnes Health Centre. <span data-i18n="footer.rights">All rights reserved.</span></div>
+            <nav class="footer-policies" aria-label="Legal policies">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms</a>
+                <a href="cookie-policy.html">Cookie Policy</a>
+                <a href="refund-policy.html">Refund Policy</a>
+            </nav>
         </div>
     </div>
 </footer>

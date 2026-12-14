@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn about St. Agnes Health Centre — compassionate, community-centered healthcare in Douala since 2007.">
+    <meta name="description" content="Learn about St. Agnes Health Centre and our community-centered healthcare services in Douala.">
     <title>About Us - St. Agnes Health Centre</title>
+    <link rel="canonical" href="https://stagnes.com/about.html">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="styles.css" rel="stylesheet">
     <script type="text/javascript">
@@ -16,8 +17,8 @@
             }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-    <script src="translate.js"></script>
+    <script defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script defer src="translate.js"></script>
 </head>
 <body>
 
@@ -30,6 +31,7 @@
         <a href="about.html">About Us</a>
         <a href="services.html">Services</a>
         <a href="our-team.html">Our Team</a>
+        <a href="locations.html" data-i18n="nav.locations">Our Locations</a>
         <a href="contact.html">Contact</a>
     </div>
 </nav>
@@ -50,6 +52,7 @@
                     <li class="nav-item"><a class="nav-link active" href="about.html" data-i18n="nav.about">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="our-team.html" data-i18n="nav.team">Our Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="locations.html" data-i18n="nav.locations">Our Locations</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </div>
@@ -75,7 +78,7 @@
         </a>
         <span class="section-label" data-i18n="label.about">About Us</span>
         <h1 data-i18n="about-title">Compassionate Care for Our Community</h1>
-        <p class="page-hero-subtitle" data-i18n="about-desc">St. Agnes Health Centre has been serving the community since 2007, providing top-notch medical care with a dedicated team of professionals. Our mission is to improve lives through compassionate healthcare.</p>
+        <p class="page-hero-subtitle" data-i18n="about-desc">St. Agnes Health Centre provides community healthcare through a dedicated team of professionals. Our mission is to support patient wellbeing through compassionate care.</p>
     </div>
 </section>
 
@@ -89,7 +92,7 @@
                 <p class="lead">Our team of experienced doctors, nurses, and support staff are united by a shared commitment to patient-centered care. We combine modern medical technology with a warm, human touch to ensure every visit feels comfortable and reassuring.</p>
                 <div class="about-stats">
                     <div class="stat-item">
-                        <span class="stat-number">17+</span>
+                        <span class="stat-number">24/7</span>
                         <span class="stat-label" data-i18n="about.stat1_label">Years of Service</span>
                     </div>
                     <div class="stat-item">
@@ -103,14 +106,14 @@
                 </div>
             </div>
             <div class="about-media reveal reveal-delay-2">
-                <img src="images/id1.jpg" alt="St. Agnes Health Centre facility">
+                <img src="images/id1.webp" srcset="images/id1-480.webp 480w, images/id1-960.webp 960w, images/id1.webp 1600w" sizes="(max-width: 900px) 480px, 50vw" alt="St. Agnes Health Centre receptionist assisting a patient" loading="lazy" decoding="async">
                 <div class="about-badge" data-i18n="about.badge">Est. 2007</div>
             </div>
         </div>
 
         <!-- Video Section -->
         <div class="video-wrapper reveal" style="margin-top:56px;">
-            <video width="100%" height="420" controls preload="metadata">
+            <video width="100%" height="420" controls preload="none" poster="images/clinic.webp">
                 <source src="images/vid1.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
